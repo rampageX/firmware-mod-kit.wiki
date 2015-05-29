@@ -116,26 +116,65 @@ Below is an example of the commands to run in order to extract a DD-WRT firmware
 
 The Firmware Mod Kit consists of a collection of tools useful when working with embedded firmware images. These include those listed below, though there are MANY MORE that are not listed here.
 
-Tool 	Description
-AsusTRX 	An extended version of ASUSTRX that can build both 'normal' TRX files and, optionally, those with an ASUS addver style header appended. It can also, uniquely, force segment offsets in the TRX (with -b switch) for compatibility with Marvell ASUS devices like the WL-530g. This tool replaces both 'normal' trx tool and addver. Current versions included are: 0.90 beta.
-AddPattern 	Utility to pre-pend Linksys style HDR0 header to a TRX.
-AddVer 	ASUS utility to append a header to a TRX image that contains version information. ASUSTRX includes this capability. Current version: unversioned.
-Binwalk 	Scans firmware images for known file types (firmware headers, compressed kernels, file systems, etc.)
-CramFSCK 	CRAMFS file system image checker and extractor. Current versions included are: 2.4x.
-CramFSSwap 	Utility to swap the endianess of a CramFS image
-CRCalc 	Utility to patch all uImage and TRX headers inside a given firmware image.
-MkSquashFS 	Builds a squashfs file system image. Current versions included are: 2.1-r2, 3.0.
-MkCramFS 	Builds a cramfs file system image. Coming in next version. Current versions included are: 2.4x.
-MotorolaBin 	Utility that prepends 8 byte headers to TRX images for Motorola devices WR850G, WA840G, WE800G. Current version: unversioned.
-Splitter3 	Utility to scan and extract a firmware image's component parts.
-Tpl-tool 	Utility to manipulate TP-Link vendor format images.
-UnCramFS 	Alternate tool to extract a cramfs file system image. Use cramfsck instead whenever possible as it seems to be more reliable. Current versions included are: 0.7 (for cramfs v2.x).
-UnCramFS-LZMA 	Alternate tool to extract LZMA-compressed cramfs file system images, such as those used by OpenRG.
-UnSquashFS 	Extracts a zlib squashfs file system image. Current versions included are 1.0 for 3.0 images and 1.0 for 2.x images (my own blend).
-UnSquashFS-LZMA 	Extracts an lzma squashfs file system image. Current versions included are 1.0 for 3.0 images and 1.0 for 2.x images (my own blend). Note: Not all squashfs-lzma patches are compatible with one another. I'm working on adding support for all common squashfs-lzma variations.
-UnTRX 	Splits TRX style firmwares into their component parts. Also supports pre-pended addpattern HDR0 style headers. This was developed exclusively for this kit. Current versions included are: 0.45.
-WebDecomp 	Extracts and restores Web GUI files from DD-WRT firmware images, allowing modifications to the Web pages.
-WRTVxImgTool 	Utility to generate VxWorks compatible firmware images for the WRT54G(S) v5 series.
+### Tool 	    
+### Description
+
+**AsusTRX** 	
+An extended version of ASUSTRX that can build both 'normal' TRX files and, optionally, those with an ASUS addver style header appended. It can also, uniquely, force segment offsets in the TRX (with -b switch) for compatibility with Marvell ASUS devices like the WL-530g. This tool replaces both 'normal' trx tool and addver. Current versions included are: 0.90 beta.
+
+**AddPattern** 	
+Utility to pre-pend Linksys style HDR0 header to a TRX.
+
+**AddVer** 	    
+ASUS utility to append a header to a TRX image that contains version information. ASUSTRX includes this capability. Current version: unversioned.
+
+**Binwalk** 	
+Scans firmware images for known file types (firmware headers, compressed kernels, file systems, etc.)
+
+**CramFSCK** 	
+CRAMFS file system image checker and extractor. Current versions included are: 2.4x.
+
+**CramFSSwap** 	
+Utility to swap the endianess of a CramFS image
+
+**CRCalc** 	
+Utility to patch all uImage and TRX headers inside a given firmware image.
+
+**MkSquashFS** 	
+Builds a squashfs file system image. Current versions included are: 2.1-r2, 3.0.
+
+**MkCramFS** 	
+Builds a cramfs file system image. Coming in next version. Current versions included are: 2.4x.
+
+**MotorolaBin** 	
+Utility that prepends 8 byte headers to TRX images for Motorola devices WR850G, WA840G, WE800G. Current version: unversioned.
+
+**Splitter3** 	
+Utility to scan and extract a firmware image's component parts.
+
+**Tpl-tool** 	
+Utility to manipulate TP-Link vendor format images.
+
+**UnCramFS** 	
+Alternate tool to extract a cramfs file system image. Use cramfsck instead whenever possible as it seems to be more reliable. Current versions included are: 0.7 (for cramfs v2.x).
+
+**UnCramFS-LZMA** 	
+Alternate tool to extract LZMA-compressed cramfs file system images, such as those used by OpenRG.
+
+**UnSquashFS** 	
+Extracts a zlib squashfs file system image. Current versions included are 1.0 for 3.0 images and 1.0 for 2.x images (my own blend).
+
+**UnSquashFS-LZMA** 	
+Extracts an lzma squashfs file system image. Current versions included are 1.0 for 3.0 images and 1.0 for 2.x images (my own blend). Note: Not all squashfs-lzma patches are compatible with one another. I'm working on adding support for all common squashfs-lzma variations.
+
+**UnTRX** 	
+Splits TRX style firmwares into their component parts. Also supports pre-pended addpattern HDR0 style headers. This was developed exclusively for this kit. Current versions included are: 0.45.
+
+**WebDecomp** 	
+Extracts and restores Web GUI files from DD-WRT firmware images, allowing modifications to the Web pages.
+
+**WRTVxImgTool** 	
+Utility to generate VxWorks compatible firmware images for the WRT54G(S) v5 series.
 
 ## Other Links ##
 
