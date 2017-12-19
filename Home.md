@@ -44,7 +44,7 @@ The Firmware Mod Kit uses a 'hard coded' working directory of 'fmk'. The extract
 
 Automated firmware extraction typically works with most firmware images that employ uImage/TRX firmware headers and use SquashFS or CramFS file systems. Currently, extract-firmware.sh is the preferred method of extraction as it supports more firmware types than the older old-extract.sh script. However, old-extract.sh is still included and works with many firmware formats.
 
-Usage for both extract-firmware.sh and extract_firmware.sh is straight forward:
+Usage for both `extract-firmware.sh` and `build-firmware.sh` is straight forward:
 
       $ ./extract-firmware.sh firmware.bin
 
