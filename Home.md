@@ -17,6 +17,10 @@ OR for RedHat:
     yum groupinstall "Development Tools"
     yum install git zlib1g-dev xz-devel python-magic
 
+Arch Linux: 
+
+There is a AUR package for <https://aur.archlinux.org/packages/firmware-mod-kit/>
+
 For other distros, you should install the equivalent packages using your distro's package manager.
 
 The Firmware Mod Kit is only supported on the Linux platform. With a few small modifications, it should work on other POSIX platforms.
