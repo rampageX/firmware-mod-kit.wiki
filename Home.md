@@ -15,7 +15,7 @@ For Ubuntu:
 OR for RedHat:
 
     yum groupinstall "Development Tools"
-    yum install git zlib1g-dev xz-devel python-magic
+    yum install git zlib1g-dev xz-devel python-magic zlib-devel
 
 Arch Linux: 
 
