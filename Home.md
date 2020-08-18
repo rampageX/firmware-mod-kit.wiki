@@ -10,7 +10,7 @@ In order to use the Firmware Mod Kit, you must have a subversion client, standar
 
 For Ubuntu:
 
-    $ sudo apt-get install git build-essential zlib1g-dev liblzma-dev python-magic bsdmainutils
+    $ sudo apt-get install git build-essential zlib1g-dev liblzma-dev python-magic bsdmainutils autoconf
 
 OR for RedHat:
 
