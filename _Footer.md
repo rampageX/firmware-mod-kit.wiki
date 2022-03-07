@@ -1,0 +1,1 @@
+ubuntu 16.04 works 100% with this tool if you need to use it and your machine gives problems
